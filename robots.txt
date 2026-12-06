@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bestiptvcanada.vercel.app/sitemap.xml
