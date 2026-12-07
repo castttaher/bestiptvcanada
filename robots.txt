@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://bestiptvcanada.vercel.app/sitemap.xml
+# Updated 2026-12-07
